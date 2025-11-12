@@ -1,0 +1,37 @@
+* {margin:0;padding:0;box-sizing:border-box}
+
+body {font-size:16px;font-family:'Malgun Gothic', '맑은 고딕'}
+
+header {width:100%;height:51px;padding:0 10px;background-color:#334}
+header .title {float:left}
+header .login {float:right}
+header .title a, header .login a {display:inline-block;padding:0 5px;color:#fff;line-height:50px;text-decoration:none}
+header .title a {font-weight:bold}
+
+nav {float:left;width:200px;min-height:500px;border-top:1px solid #666;background-color:#334}
+nav ul {list-style:none}
+nav li a {display:block;width:100%;padding:0 10px;line-height:40px;color:#fff}
+nav li + li a {border-top:1px solid #666}
+
+section {padding-left:200px}
+section article {padding:10px}
+section article p {margin-bottom:10px;padding:0}
+
+.box-login {width:350px;margin:0 auto;padding:10px}
+.box-login label {display:block;padding:5px 0}
+.box-login label span {display:inline-block;width:120px;text-align:right;font-size:14px}
+.box-login label input {width:150px;}
+.box-login .txt-login-err, .box-login .txt-join-err {font-size:14px;color:#f00}
+.box-login .txt-join-err {padding-left:120px}
+.box-login .wrap-login-btn {display:block;margin-top:5px;padding-left:120px}
+.box-login .wrap-login-btn button {padding:5px;border:1px solid #258;border-radius:10px;background-color:#369;color:#fff;cursor:pointer}
+
+.box-member-title {width:300px;margin:10px}
+#permission_list .box-permission-submit {width:250px;margin:10px;text-align:center}
+.box-permission-submit button {padding:5px;border:1px solid #258;border-radius:10px;background-color:#369;color:#fff;cursor:pointer}
+
+#member_list table, #permission_list table {margin:10px;border:1px solid #ddd;border-collapse:collapse}
+#member_list table th, #member_list table td, #permission_list table th, #permission_list table td {padding:5px;border:1px solid #ddd}
+#member_list table .txt-center, #permission_list table .txt-center {text-align:center}
+
+footer {clear:both;padding:10px;border-top:1px solid #ccc}
